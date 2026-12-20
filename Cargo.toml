@@ -47,7 +47,7 @@ image = { version = "0.25.10", default-features = false, features = [
 ] }
 
 # CardDAV
-httpdate = "1.0.3"
+httpdate = "1.0.4"
 percent-encoding = "2.3.2"
 reqwest = { version = "0.13.5", default-features = false, features = [
     "rustls",
