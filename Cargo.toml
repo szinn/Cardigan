@@ -18,7 +18,7 @@ cg-database = { path = "crates/database" }
 
 # Error handling
 anyhow = "1.0.105"
-thiserror = "2.0.21"
+thiserror = "2.0.24"
 
 # Database
 sea-orm = { version = "2.0.4", features = [
